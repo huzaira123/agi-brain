@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+websockets
+edge-tts
+groq
+chromadb
+python-dotenv
+opencv-python
+playwright
+regex
+# deepface # Commented out for Lite Mode (User can uncomment for Face ID)
+# tf-keras
+# openai-whisper
+# pyannote.audio
+# librosa
+# soundfile

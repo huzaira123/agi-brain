@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: agi-brain
+    env: python
+    buildCommand: pip install -r backend/requirements_lite.txt
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
